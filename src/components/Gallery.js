@@ -1,10 +1,10 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { GALLERY_IMAGES } from '../constants/data';
 import { AnimSection } from '../hooks/useInView';
 import './Gallery.css';
 
 export default function Gallery() {
-  const [lightbox, setLightbox] = useState(null); // index or null
+  const [lightbox, setLightbox] = useState(null);
 
   const openLightbox = (i) => setLightbox(i);
   const closeLightbox = () => setLightbox(null);
@@ -30,7 +30,9 @@ export default function Gallery() {
 
   useEffect(() => {
     document.body.style.overflow = lightbox !== null ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    return () => {
+      document.body.style.overflow = '';
+    };
   }, [lightbox]);
 
   return (
@@ -39,15 +41,15 @@ export default function Gallery() {
         <AnimSection className="gallery__header">
           <span className="section-label">फोटो गॅलरी</span>
           <h2 className="section-title">
-            आमच्या <span className="gallery__title-accent">शेताचे</span> दृश्य
+            आमच्या <span className="gallery__title-accent">फार्मचे</span> क्षण
           </h2>
           <div className="divider centered" />
-          <p className="gallery__subtitle">फोटोवर क्लिक करा मोठा पाहण्यासाठी</p>
+          <p className="gallery__subtitle">नवीन अपलोड केलेले फोटो आता संपूर्ण गॅलरीमध्ये जोडले आहेत</p>
         </AnimSection>
 
         <div className="gallery__grid">
           {GALLERY_IMAGES.map((img, i) => (
-            <AnimSection key={i} delay={i * 0.05}>
+            <AnimSection key={`${img.caption}-${i}`} delay={i * 0.05}>
               <div className="gallery__item" onClick={() => openLightbox(i)}>
                 <img src={img.thumb} alt={img.caption} className="gallery__img" loading="lazy" />
                 <div className="gallery__item-overlay">
@@ -63,27 +65,44 @@ export default function Gallery() {
         </div>
       </div>
 
-      {/* LIGHTBOX */}
       {lightbox !== null && (
         <div className="lightbox" onClick={closeLightbox}>
-          <button className="lightbox__close" onClick={closeLightbox} aria-label="Close">✕</button>
+          <button className="lightbox__close" onClick={closeLightbox} aria-label="Close">
+            ✕
+          </button>
 
-          <button className="lightbox__nav lightbox__nav--prev" onClick={(e) => { e.stopPropagation(); prev(); }} aria-label="Previous">‹</button>
+          <button
+            className="lightbox__nav lightbox__nav--prev"
+            onClick={(e) => {
+              e.stopPropagation();
+              prev();
+            }}
+            aria-label="Previous"
+          >
+            ‹
+          </button>
 
           <div className="lightbox__content" onClick={(e) => e.stopPropagation()}>
-            <img
-              src={GALLERY_IMAGES[lightbox].src}
-              alt={GALLERY_IMAGES[lightbox].caption}
-              className="lightbox__img"
-            />
+            <img src={GALLERY_IMAGES[lightbox].src} alt={GALLERY_IMAGES[lightbox].caption} className="lightbox__img" />
             <div className="lightbox__caption">
               <span className="lightbox__category">{GALLERY_IMAGES[lightbox].category}</span>
               <p>{GALLERY_IMAGES[lightbox].caption}</p>
-              <span className="lightbox__counter">{lightbox + 1} / {GALLERY_IMAGES.length}</span>
+              <span className="lightbox__counter">
+                {lightbox + 1} / {GALLERY_IMAGES.length}
+              </span>
             </div>
           </div>
 
-          <button className="lightbox__nav lightbox__nav--next" onClick={(e) => { e.stopPropagation(); next(); }} aria-label="Next">›</button>
+          <button
+            className="lightbox__nav lightbox__nav--next"
+            onClick={(e) => {
+              e.stopPropagation();
+              next();
+            }}
+            aria-label="Next"
+          >
+            ›
+          </button>
         </div>
       )}
     </section>

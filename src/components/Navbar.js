@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { NAV_ITEMS } from '../constants/data';
 import './Navbar.css';
 
@@ -45,18 +45,11 @@ export default function Navbar({ activeSection, scrollTo }) {
           </button>
         </div>
 
-        <button
-          className="navbar__hamburger mobile-only"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Menu"
-        >
-          <span className={`hamburger-icon ${menuOpen ? 'open' : ''}`}>
-            {menuOpen ? '✕' : '☰'}
-          </span>
+        <button className="navbar__hamburger mobile-only" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
+          <span className={`hamburger-icon ${menuOpen ? 'open' : ''}`}>{menuOpen ? '✕' : '☰'}</span>
         </button>
       </nav>
 
-      {/* Mobile Menu */}
       <div className={`mobile-menu mobile-only ${menuOpen ? 'mobile-menu--open' : ''}`}>
         {NAV_ITEMS.map((n) => (
           <button

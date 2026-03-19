@@ -1,35 +1,26 @@
 import React from 'react';
+import { ABOUT_IMAGES } from '../constants/data';
 import { AnimSection } from '../hooks/useInView';
 import './About.css';
 
 const FEATURES = [
-  { icon: '💧', title: 'ठिबक सिंचन', desc: 'पाण्याची बचत करत अधिक उत्पादन' },
-  { icon: '🌱', title: 'जैविक खते', desc: 'रासायनिक खतांशिवाय नैसर्गिक पद्धत' },
-  { icon: '🔬', title: 'आधुनिक तंत्रज्ञान', desc: 'नवीन वाण व तंत्रज्ञानाचा वापर' },
-  { icon: '🌿', title: 'सेंद्रिय शेती', desc: '100% नैसर्गिक, रसायनमुक्त उत्पादन' },
+  { icon: '💧', title: 'ठिबक सिंचन', desc: 'पाण्याची बचत करत जास्त उत्पादन मिळवण्यावर भर' },
+  { icon: '🌱', title: 'जैविक खते', desc: 'रासायनिक अवलंबित्व कमी करून नैसर्गिक शेती पद्धत' },
+  { icon: '🔬', title: 'आधुनिक तंत्रज्ञान', desc: 'नवीन साधने, बेड पद्धती आणि नियोजनबद्ध लागवड' },
+  { icon: '🌿', title: 'सेंद्रिय विचार', desc: 'ताजेपणा, स्वच्छता आणि मातीची सुपीकता जपणारी शेती' },
 ];
 
 export default function About() {
   return (
     <section id="about" className="about">
       <div className="about__inner container">
-
-        {/* Image side */}
         <AnimSection className="about__image-wrap">
           <div className="about__img-main-wrap">
-            <img
-              src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&q=85"
-              alt="बागायतदार फार्म शेत"
-              className="about__img-main"
-            />
+            <img src={ABOUT_IMAGES.main} alt="बागायतदार फार्म शेत" className="about__img-main" />
             <div className="about__img-overlay" />
           </div>
           <div className="about__img-secondary-wrap">
-            <img
-              src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=400&q=80"
-              alt="शेती"
-              className="about__img-secondary"
-            />
+            <img src={ABOUT_IMAGES.secondary} alt="मिरचीची काढणी" className="about__img-secondary" />
           </div>
           <div className="about__badge about__badge--exp">
             <span className="about__badge-number">१०+</span>
@@ -41,7 +32,6 @@ export default function About() {
           </div>
         </AnimSection>
 
-        {/* Text side */}
         <AnimSection className="about__text" delay={0.15}>
           <span className="section-label">आमच्याबद्दल</span>
           <h2 className="section-title">
@@ -51,14 +41,12 @@ export default function About() {
           <div className="divider" />
 
           <p className="about__para">
-            बागायतदार फार्म हे सातारा जिल्ह्यातील फलटण तालुक्यात जगताप वस्ती येथे वसलेले एक अग्रणी शेत आहे.
-            श्रेयस जगताप यांच्या नेतृत्वाखाली हे शेत गेल्या अनेक वर्षांपासून उच्च दर्जाचे फळे,
-            भाजीपाला आणि धान्य पिकवत आहे.
+            बागायतदार फार्म हे फलटण तालुक्यातील जगताप वस्ती येथे वसलेले शेत आहे. श्रेयस जगताप यांच्या
+            नेतृत्वाखाली येथे भाजीपाला, मिरची, पोल्ट्री आणि शेळीपालन यांचा समतोल विकास केला जातो.
           </p>
           <p className="about__para">
-            आम्ही आधुनिक तंत्रज्ञान आणि पारंपरिक शेती पद्धतींचा समन्वय साधून सेंद्रिय शेतीला
-            प्रोत्साहन देतो. ठिबक सिंचन, जैविक खते आणि एकात्मिक कीड व्यवस्थापन आमच्या शेतीचे
-            वैशिष्ट्य आहे.
+            आम्ही आधुनिक तंत्रज्ञान आणि पारंपरिक शेती अनुभव यांचा मेळ घालतो. ठिबक सिंचन, नियोजनबद्ध बेड,
+            रोपवाटिका आणि स्वच्छ उत्पादन प्रक्रिया यामुळे ग्राहकांना थेट शेतातून ताजे उत्पादन मिळते.
           </p>
 
           <div className="about__features">
@@ -74,9 +62,9 @@ export default function About() {
           </div>
 
           <blockquote className="about__quote">
-            "शेती हा आमचा धर्म आहे — निसर्गाशी समरस होऊन, प्रत्येक शेतकऱ्यांच्या घरात
-            समृद्धी आणण्याचे आमचे ध्येय आहे."
-            <cite>— श्रेयस जगताप</cite>
+            "शेती हा आमचा व्यवसाय नाही तर विश्वास आहे. जमिनीशी नातं ठेवून, ताजं आणि प्रामाणिक उत्पादन
+            ग्राहकांपर्यंत पोहोचवणं हेच आमचं ध्येय आहे."
+            <cite>- श्रेयस जगताप</cite>
           </blockquote>
         </AnimSection>
       </div>

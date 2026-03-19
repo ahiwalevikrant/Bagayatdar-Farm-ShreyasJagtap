@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { PRODUCTS } from '../constants/data';
+import { CONTACT_INFO, PRODUCTS } from '../constants/data';
 import { AnimSection } from '../hooks/useInView';
 import './Products.css';
 
@@ -12,11 +12,12 @@ export default function Products() {
         <AnimSection className="products__header">
           <span className="section-label">आमची उत्पादने</span>
           <h2 className="section-title">
-            ताजे, सेंद्रिय <span className="products__title-accent">शेतमाल</span>
+            ताजे, निवडक <span className="products__title-accent">शेतमाल</span>
           </h2>
           <div className="divider centered" />
           <p className="products__subtitle">
-            थेट शेतातून तुमच्यापर्यंत — रसायनमुक्त, पौष्टिक आणि ताजे उत्पादन
+            थेट शेतातून तुमच्यापर्यंत - ताजी भाजीपाला उत्पादने, मिरची, पोल्ट्री, अंडी आणि शेळीपालन
+            यांचा विश्वासार्ह पुरवठा.
           </p>
         </AnimSection>
 
@@ -28,14 +29,17 @@ export default function Products() {
                 onMouseEnter={() => setHovered(i)}
                 onMouseLeave={() => setHovered(null)}
               >
+                {p.image ? (
+                  <div className="product-card__image-wrap">
+                    <img src={p.image} alt={p.name} className="product-card__image" loading="lazy" />
+                  </div>
+                ) : null}
+
                 <div className="product-card__icon-wrap">
                   <span className="product-card__icon">{p.icon}</span>
                 </div>
 
-                <div
-                  className="product-card__badge"
-                  style={{ background: p.badgeColor }}
-                >
+                <div className="product-card__badge" style={{ background: p.badgeColor }}>
                   {p.badge}
                 </div>
 
@@ -57,14 +61,15 @@ export default function Products() {
           ))}
         </div>
 
-        {/* CTA Banner */}
         <AnimSection>
           <div className="products__cta-banner">
             <div>
-              <p className="products__cta-title">🌾 बल्क ऑर्डर साठी संपर्क करा</p>
-              <p className="products__cta-sub">हॉटेल, रेस्टॉरंट, दुकानदार — विशेष सवलत उपलब्ध</p>
+              <p className="products__cta-title">🌾 बल्क ऑर्डरसाठी संपर्क करा</p>
+              <p className="products__cta-sub">
+                हॉटेल, रेस्टॉरंट, दुकानदार आणि थेट ग्राहकांसाठी विशेष पुरवठा उपलब्ध
+              </p>
             </div>
-            <a href="tel:+919876543210">
+            <a href={`tel:${CONTACT_INFO.phone.replace(/\s+/g, '')}`}>
               <button className="btn-primary">📞 आत्ताच कॉल करा</button>
             </a>
           </div>

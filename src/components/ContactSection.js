@@ -5,25 +5,20 @@ import './ContactSection.css';
 
 const INIT = { name: '', phone: '', email: '', message: '', subject: 'सामान्य चौकशी' };
 
-const SUBJECTS = [
-  'सामान्य चौकशी',
-  'उत्पादन खरेदी',
-  'बल्क ऑर्डर',
-  'शेत भेट',
-  'इतर',
-];
+const SUBJECTS = ['सामान्य चौकशी', 'उत्पादन खरेदी', 'बल्क ऑर्डर', 'शेत भेट', 'इतर'];
 
 export default function ContactSection() {
   const [form, setForm] = useState(INIT);
-  const [status, setStatus] = useState(null); // null | 'sending' | 'success' | 'error'
+  const [status, setStatus] = useState(null);
   const [errors, setErrors] = useState({});
 
   const validate = () => {
     const e = {};
     if (!form.name.trim()) e.name = 'नाव आवश्यक आहे';
     if (!form.phone.trim()) e.phone = 'फोन नंबर आवश्यक आहे';
-    else if (!/^[6-9]\d{9}$/.test(form.phone.replace(/\s/g, '')))
+    else if (!/^[6-9]\d{9}$/.test(form.phone.replace(/\s/g, ''))) {
       e.phone = 'वैध भारतीय मोबाइल नंबर द्या';
+    }
     if (!form.message.trim()) e.message = 'संदेश आवश्यक आहे';
     return e;
   };
@@ -37,10 +32,11 @@ export default function ContactSection() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     const errs = validate();
-    if (Object.keys(errs).length) { setErrors(errs); return; }
+    if (Object.keys(errs).length) {
+      setErrors(errs);
+      return;
+    }
     setStatus('sending');
-
-    // Simulate submission (replace with real API / EmailJS / FormSubmit)
     await new Promise((r) => setTimeout(r, 1800));
     setStatus('success');
     setForm(INIT);
@@ -64,13 +60,10 @@ export default function ContactSection() {
             आमच्याशी <span className="contact__title-accent">बोला</span>
           </h2>
           <div className="divider" />
-          <p className="contact__subtitle">
-            प्रश्न, ऑर्डर किंवा शेत भेटीसाठी आम्हाला संपर्क करा
-          </p>
+          <p className="contact__subtitle">प्रश्न, ऑर्डर किंवा शेत भेटीसाठी आम्हाला संपर्क करा</p>
         </AnimSection>
 
         <div className="contact__layout">
-          {/* Left: Info + Map */}
           <AnimSection className="contact__left">
             <div className="contact__info-cards">
               {INFO_CARDS.map((c) => (
@@ -90,7 +83,6 @@ export default function ContactSection() {
               ))}
             </div>
 
-            {/* Map */}
             <div className="contact__map-wrap">
               <iframe
                 src={CONTACT_INFO.mapSrc}
@@ -108,17 +100,12 @@ export default function ContactSection() {
             </div>
           </AnimSection>
 
-          {/* Right: Form */}
           <AnimSection className="contact__right" delay={0.15}>
             <div className="contact__form-card">
               <h3 className="contact__form-title">संदेश पाठवा</h3>
               <p className="contact__form-sub">आम्ही लवकरात लवकर उत्तर देऊ</p>
 
-              {status === 'success' && (
-                <div className="contact__success">
-                  ✅ तुमचा संदेश यशस्वीरित्या पाठवला! आम्ही लवकरच संपर्क करू.
-                </div>
-              )}
+              {status === 'success' && <div className="contact__success">✅ तुमचा संदेश यशस्वीरित्या पाठवला.</div>}
 
               <form className="contact__form" onSubmit={handleSubmit} noValidate>
                 <div className="contact__form-row">
@@ -153,7 +140,7 @@ export default function ContactSection() {
                 </div>
 
                 <div className="contact__field">
-                  <label className="contact__label">ईमेल (ऐच्छिक)</label>
+                  <label className="contact__label">ईमेल</label>
                   <input
                     className="contact__input"
                     type="email"
@@ -168,7 +155,11 @@ export default function ContactSection() {
                 <div className="contact__field">
                   <label className="contact__label">विषय</label>
                   <select className="contact__input contact__select" name="subject" value={form.subject} onChange={handleChange}>
-                    {SUBJECTS.map((s) => <option key={s} value={s}>{s}</option>)}
+                    {SUBJECTS.map((s) => (
+                      <option key={s} value={s}>
+                        {s}
+                      </option>
+                    ))}
                   </select>
                 </div>
 
@@ -191,7 +182,9 @@ export default function ContactSection() {
                   disabled={status === 'sending'}
                 >
                   {status === 'sending' ? (
-                    <><span className="contact__spinner" /> संदेश पाठवत आहे...</>
+                    <>
+                      <span className="contact__spinner" /> संदेश पाठवत आहे...
+                    </>
                   ) : (
                     <>📤 संदेश पाठवा</>
                   )}

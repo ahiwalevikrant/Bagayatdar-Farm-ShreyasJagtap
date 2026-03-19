@@ -1,3 +1,27 @@
+import goatsImage from '../assets/img/goat.jpg';
+import goatPairImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.43.08 AM.jpeg';
+import goatHerdImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.43.09 AM.jpeg';
+import fieldRowsWideImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.44.27 AM (1).jpeg';
+import fieldRowsSunsetImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.44.27 AM.jpeg';
+import chickenImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.45.50 AM.jpeg';
+import maizeFieldImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.45.53 AM.jpeg';
+import farmFieldImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.45.55 AM.jpeg';
+import greenChilliHarvestImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.45.59 AM.jpeg';
+import cabbageFieldImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.46.01 AM.jpeg';
+import dripIrrigationImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.46.07 AM.jpeg';
+import brinjalImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.46.13 AM.jpeg';
+import farmSunriseImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.46.14 AM.jpeg';
+import farmBedsImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.46.17 AM.jpeg';
+import farmRowsCloseImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.46.19 AM.jpeg';
+import redChilliDryingImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.55.08 AM.jpeg';
+import greenChilliCratesImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.55.09 AM.jpeg';
+import nurseryImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.55.10 AM.jpeg';
+import vegetableRowsImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.55.11 AM.jpeg';
+import chilliFieldImage from '../assets/img/WhatsApp Image 2026-03-19 at 7.13.53 AM.jpeg';
+import irrigationFieldImage from '../assets/img/WhatsApp Image 2026-03-19 at 7.13.54 AM (1).jpeg';
+import farmLandscapeImage from '../assets/img/WhatsApp Image 2026-03-19 at 7.13.54 AM (2).jpeg';
+import chilliFarmerImage from '../assets/img/WhatsApp Image 2026-03-19 at 7.13.54 AM.jpeg';
+
 export const NAV_ITEMS = [
   { label: 'मुखपृष्ठ', id: 'home' },
   { label: 'आमच्याबद्दल', id: 'about' },
@@ -7,164 +31,302 @@ export const NAV_ITEMS = [
 ];
 
 export const PRODUCTS = [
+  // {
+  //   icon: '🍇',
+  //   name: 'द्राक्षे',
+  //   nameEn: 'Grapes',
+  //   desc: 'ताजी, गोड आणि निवडक द्राक्षे. थेट शेतातून बाजारपेठ आणि ग्राहकांपर्यंत पोहोचवली जातात.',
+  //   season: 'जानेवारी - मार्च',
+  //   badge: 'निर्यात दर्जा',
+  //   badgeColor: '#2d6a2d',
+  //   image: farmLandscapeImage,
+  // },
   {
-    icon: '🍇',
-    name: 'द्राक्षे',
-    nameEn: 'Grapes',
-    desc: 'थॉम्पसन, शरद सीडलेस, कालीसाहेब वाणे. ताज्या व रसाळ द्राक्षांचे उत्पादन. निर्यातीयोग्य दर्जा.',
-    season: 'जानेवारी — मार्च',
-    badge: 'निर्यात दर्जा',
-    badgeColor: '#2d6a2d',
-  },
-  {
-    icon: '🎋',
-    name: 'ऊस',
-    nameEn: 'Sugarcane',
-    desc: 'उच्च गुणवत्तेचा ऊस. साखर उत्पादनासाठी आणि थेट रस म्हणून वापर. Co-86032 वाण.',
-    season: 'वर्षभर',
+    icon: '🌶️',
+    name: 'मिरची',
+    nameEn: 'Chilli',
+    desc: 'हिरवी आणि सुकवलेली लाल मिरची उपलब्ध. तिखटपणा, रंग आणि ताजेपणा यासाठी खास ओळख.',
+    season: 'सप्टेंबर - मार्च',
     badge: 'मुख्य पीक',
-    badgeColor: '#E8632A',
+    badgeColor: '#e8632a',
+    image: greenChilliCratesImage,
   },
-  {
-    icon: '🍅',
-    name: 'टोमॅटो',
-    nameEn: 'Tomato',
-    desc: 'सेंद्रिय पद्धतीने पिकवलेले ताजे टोमॅटो. हायब्रीड वाण. बाजारभाव नेहमीच चांगला.',
-    season: 'ऑक्टोबर — फेब्रुवारी',
-    badge: 'सेंद्रिय',
-    badgeColor: '#c44f18',
-  },
-  {
-    icon: '🫚',
-    name: 'डाळिंब',
-    nameEn: 'Pomegranate',
-    desc: 'भगवा डाळिंब. निर्यातीसाठी उपयुक्त दर्जेदार उत्पादन. Bhagwa variety.',
-    season: 'मार्च — मे',
-    badge: 'निर्यात दर्जा',
-    badgeColor: '#2d6a2d',
-  },
+  // {
+  //   icon: '🍅',
+  //   name: 'टोमॅटो',
+  //   nameEn: 'Tomato',
+  //   desc: 'ताजे, चमकदार आणि चविष्ट टोमॅटो. रोजच्या स्वयंपाकासाठी आणि व्यापारी पुरवठ्यासाठी योग्य.',
+  //   season: 'ऑक्टोबर - फेब्रुवारी',
+  //   badge: 'ताजे उत्पादन',
+  //   badgeColor: '#c44f18',
+  //   image: farmRowsImage,
+  // },
+  // {
+  //   icon: '🫚',
+  //   name: 'डाळिंब',
+  //   nameEn: 'Pomegranate',
+  //   desc: 'भगवा वाणातील निवडक डाळिंब. दर्जेदार, रसाळ आणि बाजारपेठेत मागणी असलेले उत्पादन.',
+  //   season: 'मार्च - मे',
+  //   badge: 'निवडक वाण',
+  //   badgeColor: '#2d6a2d',
+  //   image: farmSunriseImage,
+  // },
   {
     icon: '🌽',
     name: 'मका',
     nameEn: 'Maize',
-    desc: 'संकरित जाती. अधिक उत्पादन, कमी खर्च. जनावरांसाठी चारा म्हणूनही उपयुक्त.',
-    season: 'जून — सप्टेंबर',
+    desc: 'उत्पादनक्षम संकरित मका. पशुखाद्य, धान्य आणि शेती पूरक वापरासाठी उपयुक्त.',
+    season: 'जून - सप्टेंबर',
     badge: 'खरीप पीक',
     badgeColor: '#d4a017',
+    image: maizeFieldImage,
+  },
+  // {
+  //   icon: '🌶️',
+  //   name: 'मिरची',
+  //   nameEn: 'Chilli',
+  //   desc: 'हिरवी आणि सुकवलेली लाल मिरची उपलब्ध. तिखटपणा, रंग आणि ताजेपणा यासाठी खास ओळख.',
+  //   season: 'सप्टेंबर - मार्च',
+  //   badge: 'नवीन',
+  //   badgeColor: '#d62828',
+  //   image: vegetableRowsImage,
+  // },
+  {
+    icon: '🍉',
+    name: 'कलिंगड',
+    nameEn: 'Watermelon',
+    desc: 'हे उन्हाळ्यातील एक लोकप्रिय, गोड आणि थंड फळ.',
+    season: 'सप्टेंबर - मार्च',
+    badge: 'नवीन',
+    badgeColor: '#2cd61c',
+    image: farmRowsCloseImage,
   },
   {
-    icon: '🥬',
-    name: 'भाजीपाला',
-    nameEn: 'Vegetables',
-    desc: 'वांगी, मिरची, कोबी, फ्लॉवर आणि हंगामी भाजीपाला. थेट शेतातून घरापर्यंत.',
+    icon: '🐓',
+    name: 'कोंबडी',
+    nameEn: 'Chicken',
+    desc: 'शेतीसोबत पोल्ट्री पालन. निरोगी आणि स्वच्छ वातावरणात वाढवलेली कोंबडी उपलब्ध.',
     season: 'वर्षभर',
-    badge: 'ताजे',
-    badgeColor: '#4a9240',
+    badge: 'पोल्ट्री',
+    badgeColor: '#8d5524',
+    image: chickenImage,
+  },
+  {
+    icon: '🥚',
+    name: 'अंडी',
+    nameEn: 'Eggs',
+    desc: 'फार्मवरील कोंबड्यांकडून मिळणारी ताजी अंडी. घरगुती आणि किरकोळ ऑर्डरसाठी योग्य.',
+    season: 'दररोज उपलब्ध',
+    badge: 'फार्म फ्रेश',
+    badgeColor: '#e9c46a',
+    image: farmSunriseImage,
+  },
+  {
+    icon: '🐐',
+    name: 'शेळीपालन',
+    nameEn: 'Goat Farming',
+    desc: 'निवडक जातींच्या शेळ्या आणि पिल्लांची निगा राखून संगोपन. शेतीसोबत पूरक व्यवसाय म्हणून उपलब्ध.',
+    season: 'वर्षभर',
+    badge: 'पशुपालन',
+    badgeColor: '#6b4f3a',
+    image: goatsImage,
+  },
+  {
+    icon: '🍆',
+    name: 'वांगी',
+    nameEn: 'Brinjal',
+    desc: 'ताजी, चमकदार आणि बाजारात मागणी असलेली वांगी. थेट शेतातून वर्गीकरण करून पुरवठा.',
+    season: 'हंगामी',
+    badge: 'भाजीपाला',
+    badgeColor: '#7b2cbf',
+    image: brinjalImage,
   },
 ];
 
+export const HERO_VISUAL = {
+  image: chilliFarmerImage,
+  alt: 'बागायतदार फार्मवरील मिरची शेती',
+};
+
+export const ABOUT_IMAGES = {
+  main: dripIrrigationImage,
+  secondary: greenChilliHarvestImage,
+};
+
 export const GALLERY_IMAGES = [
   {
-    src: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&q=70',
-    caption: 'सकाळच्या उन्हात शेत',
-    category: 'शेत',
+    src: chilliFarmerImage,
+    thumb: chilliFarmerImage,
+    caption: 'मिरचीची पाहणी करताना',
+    category: 'मिरची',
   },
   {
-    src: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=400&q=70',
-    caption: 'हिरवीगार बागायती शेती',
-    category: 'बागायती',
+    src: greenChilliCratesImage,
+    thumb: greenChilliCratesImage,
+    caption: 'ताजी हिरवी मिरचीची काढणी',
+    category: 'उत्पादन',
   },
   {
-    src: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=400&q=70',
-    caption: 'ताज्या भाज्यांचे पीक',
+    src: redChilliDryingImage,
+    thumb: redChilliDryingImage,
+    caption: 'सुकवलेली लाल मिरची',
+    category: 'मसाला पीक',
+  },
+  {
+    src: chickenImage,
+    thumb: chickenImage,
+    caption: 'फार्मवरील पोल्ट्री पालन',
+    category: 'कोंबडीपालन',
+  },
+  {
+    src: goatPairImage,
+    thumb: goatPairImage,
+    caption: 'शेळीपालनातील निवडक शेळ्या',
+    category: 'शेळीपालन',
+  },
+  {
+    src: goatsImage,
+    thumb: goatsImage,
+    caption: 'शेळ्यांच्या पिल्लांची निगा',
+    category: 'पशुपालन',
+  },
+  {
+    src: brinjalImage,
+    thumb: brinjalImage,
+    caption: 'ताजी वांग्यांची काढणी',
     category: 'भाजीपाला',
   },
   {
-    src: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400&q=70',
-    caption: 'फुलांनी बहरलेले शेत',
-    category: 'फळबाग',
+    src: vegetableRowsImage,
+    thumb: vegetableRowsImage,
+    caption: 'सुकवलेली लाल मिरची',
+    category: 'मिरची',
   },
   {
-    src: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400&q=70',
-    caption: 'उसाची शेती',
-    category: 'ऊस',
+    src: dripIrrigationImage,
+    thumb: dripIrrigationImage,
+    caption: 'ठिबक सिंचनासह पिकांची मशागत',
+    category: 'आधुनिक शेती',
   },
   {
-    src: 'https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=400&q=70',
-    caption: 'सेंद्रिय शेती',
-    category: 'सेंद्रिय',
+    src: cabbageFieldImage,
+    thumb: cabbageFieldImage,
+    caption: 'पंक्तीमध्ये लावलेला भाजीपाला',
+    category: 'भाजीपाला',
   },
   {
-    src: 'https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?w=400&q=70',
-    caption: 'द्राक्षबाग',
-    category: 'द्राक्षे',
+    src: fieldRowsWideImage,
+    thumb: fieldRowsWideImage,
+    caption: 'कांदा बॅग भरणी',
+    category: 'तयारी',
   },
   {
-    src: 'https://images.unsplash.com/photo-1586771107445-d3ca888129ff?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1586771107445-d3ca888129ff?w=400&q=70',
-    caption: 'पीक काढणी',
-    category: 'काढणी',
+    src: fieldRowsSunsetImage,
+    thumb: fieldRowsSunsetImage,
+    caption: 'कांदा',
+    category: 'फार्म दृश्य',
   },
   {
-    src: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=85',
-    thumb: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=400&q=70',
-    caption: 'निसर्गरम्य शेती परिसर',
-    category: 'शेत',
+    src: chilliFieldImage,
+    thumb: chilliFieldImage,
+    caption: 'कुक्कुटपालन ',
+    category: 'कुक्कुटपालन ',
+  },
+  {
+    src: irrigationFieldImage,
+    thumb: irrigationFieldImage,
+    caption: 'पाण्याच्या नियोजनासह शेत',
+    category: 'सिंचन',
+  },
+  {
+    src: farmLandscapeImage,
+    thumb: farmLandscapeImage,
+    caption: 'शेत',
+    category: 'फार्म',
+  },
+  {
+    src: goatHerdImage,
+    thumb: goatHerdImage,
+    caption: 'मका',
+    category: 'फार्म',
+  },
+  {
+    src: farmFieldImage,
+    thumb: farmFieldImage,
+    caption: 'कुक्कुटपालन परिसर',
+    category: 'कुक्कुटपालन',
+  },
+  {
+    src: farmBedsImage,
+    thumb: farmBedsImage,
+    caption: 'वांगी',
+    category: 'तयारी',
+  },
+  {
+    src: farmRowsCloseImage,
+    thumb: farmRowsCloseImage,
+    caption: 'कलिंगड',
+    category: 'उन्हाळी पीक',
+  },
+  {
+    src: greenChilliHarvestImage,
+    thumb: greenChilliHarvestImage,
+    caption: 'शेतीतील शांत सकाळ',
+    category: 'शेती',
+  },
+  {
+    src: nurseryImage,
+    thumb: nurseryImage,
+    caption: 'ताजी मिरची',
+    category: 'रोपवाटिका',
   },
 ];
 
 export const TESTIMONIALS = [
   {
-    name: 'राजेंद्र पाटील',
-    village: 'इंदापूर, पुणे',
+    name: 'गणेश मोरे',
+    village: 'पुणे',
     rating: 5,
-    text: 'बागायतदार फार्मची द्राक्षे खूप उत्तम दर्जाची आहेत. श्रेयस जगताप यांची शेती पद्धती खरोखरच अनुकरणीय आहे.',
+    text: 'बागायतदार फार्मची मिरची खूप उत्तम दर्जाची आहेत. श्रेयस जगताप यांची शेती पद्धती खरोखरच अनुकरणीय आहे.',
     avatar: '👨‍🌾',
   },
   {
-    name: 'सुनीता देशमुख',
-    village: 'पंढरपूर, सोलापूर',
+    name: 'संतोष कांबळे',
+    village: 'निंबोरे',
     rating: 5,
     text: 'ताज्या भाज्या थेट शेतातून मिळतात. खूप ताजे आणि स्वादिष्ट. किंमतही परवडणारी आहे.',
     avatar: '👩‍🌾',
   },
   {
-    name: 'विठ्ठल कांबळे',
+    name: 'तृप्ती जगताप',
     village: 'बारामती, पुणे',
     rating: 5,
     text: 'श्रेयस जगताप यांचे मार्गदर्शन खूप उपयुक्त आहे. आधुनिक तंत्रज्ञानाचा वापर करून शेती करतात.',
     avatar: '👨‍💼',
   },
   {
-    name: 'मंगल शिंदे',
+    name: 'विनित अहिवळे',
     village: 'फलटण, सातारा',
     rating: 5,
-    text: 'डाळिंब खूप चांगल्या प्रतीचे. निर्यातीयोग्य दर्जा. दरवर्षी येथूनच घेतो.',
+    text: 'कलिंगड खूप चांगल्या प्रतीचे. निर्यातयोग्य दर्जा. दरवर्षी येथूनच घेतो.',
     avatar: '👩‍💼',
   },
 ];
 
 export const STATS = [
   { number: '१०+', label: 'वर्षांचा अनुभव', icon: '🏆' },
-  { number: '१०+', label: 'एकर शेती', icon: '🌿' },
+  { number: '५+', label: 'एकर शेती', icon: '🌿' },
   { number: '२०+', label: 'प्रकारची उत्पादने', icon: '🌾' },
   { number: '५००+', label: 'समाधानी ग्राहक', icon: '😊' },
 ];
 
 export const CONTACT_INFO = {
-  address: 'बागायतदार फार्म,जगताप वस्ती, फलटण तालुका, सातारा जिल्हा, महाराष्ट्र — ४१२३०१',
-  phone: '+91 98765 43210',
-  whatsapp: '919876543210',
+  address: 'बागायतदार फार्म, जगताप वस्ती, फलटण तालुका, सातारा जिल्हा, महाराष्ट्र - ४१२३०१',
+  phone: '+91 97660 45964',
+  whatsapp: '919766045964',
   email: 'bagayatdarfarm@gmail.com',
   mapSrc:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3791.5!2d74.51741731486088!3d18.035241587100835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc3a3c9b326e09b%3A0x2987205ec338e047!2sBagayatdar%20Farm!5e0!3m2!1sen!2sin!4v1',
-  hours: 'सकाळी ७:०० — सायंकाळी ७:०० (सर्व दिवस)',
+  hours: 'सकाळी ७:०० - सायंकाळी ७:०० (सर्व दिवस)',
   mapsLink: 'https://maps.google.com/?q=18.0352415,74.5196159',
 };
