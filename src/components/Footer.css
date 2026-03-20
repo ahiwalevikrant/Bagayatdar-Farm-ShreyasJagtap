@@ -1,5 +1,5 @@
 .footer {
-  background: #0a1a0a;
+  background: #202918;
   color: rgba(255,255,255,0.65);
 }
 
@@ -19,19 +19,27 @@
 }
 
 .footer__logo-icon {
-  width: 44px; height: 44px;
+  width: 56px; height: 56px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--saffron), var(--dark-saffron));
+  background: radial-gradient(circle at 30% 30%, #fff9eb, var(--cream-dark));
   display: flex; align-items: center; justify-content: center;
-  font-size: 1.3rem;
-  box-shadow: 0 4px 14px rgba(232,99,42,0.3);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+  border: 2px solid rgba(185, 150, 89, 0.4);
   flex-shrink: 0;
+  overflow: hidden;
+}
+
+.footer__logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .footer__logo-name {
   font-size: 1.05rem;
   font-weight: 900;
-  color: var(--saffron);
+  color: var(--cream);
   line-height: 1.1;
 }
 
@@ -65,8 +73,8 @@
 }
 .footer__social-btn:hover { transform: scale(1.12); }
 .footer__social-btn--wa { background: #25D366; }
-.footer__social-btn--email { background: var(--saffron); }
-.footer__social-btn--phone { background: var(--green); }
+.footer__social-btn--email { background: var(--gold); color: var(--dark-green); }
+.footer__social-btn--phone { background: var(--saffron); color: white; }
 
 .footer__col-title {
   font-size: 0.82rem;

@@ -1,5 +1,5 @@
 import React from 'react';
-import { CONTACT_INFO, NAV_ITEMS, PRODUCTS } from '../constants/data';
+import { BRAND_ASSETS, CONTACT_INFO, NAV_ITEMS, PRODUCTS } from '../constants/data';
 import './Footer.css';
 
 export default function Footer({ scrollTo }) {
@@ -10,10 +10,12 @@ export default function Footer({ scrollTo }) {
       <div className="footer__top container">
         <div className="footer__brand">
           <div className="footer__logo">
-            <div className="footer__logo-icon">🌾</div>
+            <div className="footer__logo-icon">
+              <img src={BRAND_ASSETS.markLogo} alt="बागायतदार फार्म लोगो" className="footer__logo-image" />
+            </div>
             <div>
               <div className="footer__logo-name">बागायतदार फार्म</div>
-              <div className="footer__logo-sub">BAGAYATDAR FARM</div>
+              <div className="footer__logo-sub">FRESH AND NATURAL PRODUCT</div>
             </div>
           </div>
           <p className="footer__tagline">

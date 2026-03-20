@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { NAV_ITEMS } from '../constants/data';
+import { BRAND_ASSETS, NAV_ITEMS } from '../constants/data';
 import './Navbar.css';
 
 export default function Navbar({ activeSection, scrollTo }) {
@@ -22,11 +22,11 @@ export default function Navbar({ activeSection, scrollTo }) {
       <nav className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
         <div className="navbar__brand" onClick={() => handleNav('home')}>
           <div className="navbar__logo-circle">
-            <span>🌾</span>
+            <img src={BRAND_ASSETS.markLogo} alt="बागायतदार फार्म लोगो" className="navbar__logo-image" />
           </div>
           <div className="navbar__brand-text">
             <span className="navbar__name">बागायतदार फार्म</span>
-            <span className="navbar__sub">BAGAYATDAR FARM</span>
+            <span className="navbar__sub">FRESH AND NATURAL PRODUCT</span>
           </div>
         </div>
 

@@ -9,16 +9,16 @@
   justify-content: space-between;
   padding: 0 5vw;
   height: 70px;
-  background: rgba(255, 253, 245, 0.92);
+  background: rgba(248, 242, 223, 0.92);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(232, 99, 42, 0.1);
+  border-bottom: 1px solid rgba(164, 123, 66, 0.16);
   transition: box-shadow 0.3s, background 0.3s;
 }
 
 .navbar--scrolled {
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
-  background: rgba(255, 253, 245, 0.98);
+  background: rgba(248, 242, 223, 0.98);
 }
 
 .navbar__brand {
@@ -29,16 +29,24 @@
 }
 
 .navbar__logo-circle {
-  width: 44px;
-  height: 44px;
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--saffron), var(--dark-saffron));
+  background: radial-gradient(circle at 30% 30%, #fff9eb, var(--cream-dark));
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.3rem;
-  box-shadow: 0 4px 12px rgba(232, 99, 42, 0.3);
+  box-shadow: 0 8px 18px rgba(68, 92, 42, 0.18);
+  border: 2px solid rgba(185, 150, 89, 0.45);
   flex-shrink: 0;
+  overflow: hidden;
+}
+
+.navbar__logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .navbar__brand-text {
@@ -49,15 +57,15 @@
 .navbar__name {
   font-size: 1.1rem;
   font-weight: 900;
-  color: var(--saffron);
+  color: var(--green);
   line-height: 1.1;
 }
 
 .navbar__sub {
   font-size: 0.58rem;
   font-weight: 700;
-  color: var(--green);
-  letter-spacing: 2px;
+  color: var(--saffron);
+  letter-spacing: 1.3px;
 }
 
 .navbar__links {
@@ -81,13 +89,13 @@
 }
 
 .navbar__link:hover {
-  color: var(--saffron);
-  background: rgba(232, 99, 42, 0.06);
+  color: var(--green);
+  background: rgba(68, 92, 42, 0.08);
 }
 
 .navbar__link--active {
-  color: var(--saffron);
-  border-bottom-color: var(--saffron);
+  color: var(--green);
+  border-bottom-color: var(--gold);
 }
 
 .navbar__cta {

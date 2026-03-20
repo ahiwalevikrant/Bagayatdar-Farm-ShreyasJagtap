@@ -1,4 +1,6 @@
 import goatsImage from '../assets/img/goat.jpg';
+import logo1Image from '../assets/img/logo1.jpeg';
+import logo2Image from '../assets/img/logo2.jpeg';
 import goatPairImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.43.08 AM.jpeg';
 import goatHerdImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.43.09 AM.jpeg';
 import fieldRowsWideImage from '../assets/img/WhatsApp Image 2026-03-19 at 6.44.27 AM (1).jpeg';
@@ -73,9 +75,9 @@ export const PRODUCTS = [
   // },
   {
     icon: '🌽',
-    name: 'मका',
-    nameEn: 'Maize',
-    desc: 'उत्पादनक्षम संकरित मका. पशुखाद्य, धान्य आणि शेती पूरक वापरासाठी उपयुक्त.',
+    name: 'बाजरी',
+    nameEn: 'Pearl Millet',
+    desc: 'अत्यंत पौष्टिक आणि ग्लूटेन-मुक्त तृणधान्य. लोह, प्रथिने, कॅल्शियम आणि फायबरने समृद्ध',
     season: 'जून - सप्टेंबर',
     badge: 'खरीप पीक',
     badgeColor: '#d4a017',
@@ -143,9 +145,14 @@ export const PRODUCTS = [
   },
 ];
 
+export const BRAND_ASSETS = {
+  primaryLogo: logo1Image,
+  markLogo: logo2Image,
+};
+
 export const HERO_VISUAL = {
-  image: chilliFarmerImage,
-  alt: 'बागायतदार फार्मवरील मिरची शेती',
+  image: logo1Image,
+  alt: 'बागायतदार फार्म लोगो',
 };
 
 export const ABOUT_IMAGES = {
@@ -321,9 +328,9 @@ export const STATS = [
 ];
 
 export const CONTACT_INFO = {
-  address: 'बागायतदार फार्म, जगताप वस्ती, फलटण तालुका, सातारा जिल्हा, महाराष्ट्र - ४१२३०१',
-  phone: '+91 97660 45964',
-  whatsapp: '919766045964',
+  address: 'बागायतदार फार्म, जगताप वस्ती, फलटण, सातारा - ४१५५२३',
+  phone: '+91 8605546787',
+  whatsapp: '+91 8605546787',
   email: 'bagayatdarfarm@gmail.com',
   mapSrc:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3791.5!2d74.51741731486088!3d18.035241587100835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc3a3c9b326e09b%3A0x2987205ec338e047!2sBagayatdar%20Farm!5e0!3m2!1sen!2sin!4v1',

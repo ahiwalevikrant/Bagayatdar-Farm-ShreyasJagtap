@@ -1,18 +1,18 @@
-/* ===== BAGAYATDAR FARM — Global Styles ===== */
+/* ===== BAGAYATDAR FARM - Global Styles ===== */
 :root {
-  --saffron: #E8632A;
-  --dark-saffron: #c44f18;
-  --saffron-light: #f0845a;
-  --green: #2d6a2d;
-  --light-green: #4a9240;
-  --dark-green: #1a3d1a;
-  --gold: #d4a017;
-  --gold-light: #f5c87a;
-  --cream: #fffdf5;
-  --cream-dark: #f5f0e8;
-  --dark: #1a1a0e;
-  --gray: #6b7280;
-  --mud: #7a5c2e;
+  --saffron: #a47b42;
+  --dark-saffron: #7c5b30;
+  --saffron-light: #c6a46e;
+  --green: #445c2a;
+  --light-green: #6d8750;
+  --dark-green: #25331b;
+  --gold: #b99659;
+  --gold-light: #e3cf9c;
+  --cream: #f8f2df;
+  --cream-dark: #efe6c9;
+  --dark: #221b12;
+  --gray: #6f6a5c;
+  --mud: #765d33;
 }
 
 * {
@@ -27,7 +27,7 @@ html {
 
 body {
   font-family: 'Noto Sans Devanagari', 'Hind', serif;
-  background: var(--cream);
+  background: linear-gradient(180deg, #fbf6e8 0%, var(--cream) 100%);
   color: var(--dark);
   overflow-x: hidden;
   line-height: 1.6;
@@ -58,7 +58,6 @@ button {
   cursor: pointer;
 }
 
-/* ===== Utility Classes ===== */
 .section-label {
   font-size: 0.75rem;
   letter-spacing: 4px;
@@ -81,7 +80,7 @@ button {
 .divider {
   width: 60px;
   height: 4px;
-  background: var(--saffron);
+  background: var(--gold);
   border-radius: 2px;
   margin: 16px 0 28px;
 }
@@ -97,72 +96,72 @@ button {
 }
 
 .btn-primary {
-  background: var(--saffron);
+  background: linear-gradient(135deg, var(--green), #587337);
   color: white;
   border: none;
   padding: 14px 32px;
   border-radius: 6px;
   font-size: 1rem;
   font-weight: 700;
-  cursor: pointer;
   transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
-  box-shadow: 0 4px 16px rgba(232, 99, 42, 0.3);
+  box-shadow: 0 8px 20px rgba(68, 92, 42, 0.26);
   display: inline-flex;
   align-items: center;
   gap: 8px;
 }
+
 .btn-primary:hover {
-  background: var(--dark-saffron);
+  background: linear-gradient(135deg, #3a4d24, var(--green));
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(232, 99, 42, 0.4);
+  box-shadow: 0 10px 28px rgba(37, 51, 27, 0.32);
 }
 
 .btn-outline {
   background: transparent;
-  color: var(--saffron);
-  border: 2px solid var(--saffron);
+  color: var(--green);
+  border: 2px solid var(--gold);
   padding: 12px 28px;
   border-radius: 6px;
   font-size: 1rem;
   font-weight: 600;
-  cursor: pointer;
   transition: all 0.2s;
   display: inline-flex;
   align-items: center;
   gap: 8px;
 }
+
 .btn-outline:hover {
-  background: var(--saffron);
+  background: var(--green);
+  border-color: var(--green);
   color: white;
 }
 
 .btn-white {
   background: white;
-  color: var(--saffron);
+  color: var(--green);
   border: none;
   padding: 14px 32px;
   border-radius: 6px;
   font-size: 1rem;
   font-weight: 700;
-  cursor: pointer;
   transition: all 0.2s;
   box-shadow: 0 4px 16px rgba(0,0,0,0.15);
 }
+
 .btn-white:hover {
   background: var(--cream);
   transform: translateY(-2px);
 }
 
-/* ===== Animations ===== */
 @keyframes float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-12px); }
 }
 
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgba(232, 99, 42, 0.4); }
-  70% { box-shadow: 0 0 0 20px rgba(232, 99, 42, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(232, 99, 42, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(164, 123, 66, 0.34); }
+  70% { box-shadow: 0 0 0 20px rgba(164, 123, 66, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(164, 123, 66, 0); }
 }
 
 @keyframes fadeUp {
@@ -187,7 +186,6 @@ button {
   animation: float 4s ease-in-out infinite;
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 768px) {
   .desktop-only { display: none !important; }
   .mobile-only { display: block !important; }

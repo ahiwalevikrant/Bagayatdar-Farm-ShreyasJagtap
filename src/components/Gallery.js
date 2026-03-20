@@ -44,7 +44,7 @@ export default function Gallery() {
             आमच्या <span className="gallery__title-accent">फार्मचे</span> क्षण
           </h2>
           <div className="divider centered" />
-          <p className="gallery__subtitle">नवीन अपलोड केलेले फोटो आता संपूर्ण गॅलरीमध्ये जोडले आहेत</p>
+          {/* <p className="gallery__subtitle">नवीन अपलोड केलेले फोटो आता संपूर्ण गॅलरीमध्ये जोडले आहेत</p> */}
         </AnimSection>
 
         <div className="gallery__grid">

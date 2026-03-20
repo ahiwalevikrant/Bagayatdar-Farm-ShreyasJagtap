@@ -5,9 +5,9 @@ import './About.css';
 
 const FEATURES = [
   { icon: '💧', title: 'ठिबक सिंचन', desc: 'पाण्याची बचत करत जास्त उत्पादन मिळवण्यावर भर' },
-  { icon: '🌱', title: 'जैविक खते', desc: 'रासायनिक अवलंबित्व कमी करून नैसर्गिक शेती पद्धत' },
+  { icon: '🌱', title: 'सेंद्रिय खत', desc: 'रासायनिक अवलंबित्व कमी करून नैसर्गिक शेती पद्धत' },
   { icon: '🔬', title: 'आधुनिक तंत्रज्ञान', desc: 'नवीन साधने, बेड पद्धती आणि नियोजनबद्ध लागवड' },
-  { icon: '🌿', title: 'सेंद्रिय विचार', desc: 'ताजेपणा, स्वच्छता आणि मातीची सुपीकता जपणारी शेती' },
+  { icon: '🌿', title: 'अवशेष मुक्त शेती', desc: 'ताजेपणा, स्वच्छता आणि मातीची सुपीकता जपणारी शेती' },
 ];
 
 export default function About() {
@@ -27,7 +27,7 @@ export default function About() {
             <span className="about__badge-text">वर्षांचा अनुभव</span>
           </div>
           <div className="about__badge about__badge--acres">
-            <span className="about__badge-number">१०+</span>
+            <span className="about__badge-number">५+</span>
             <span className="about__badge-text">एकर शेती</span>
           </div>
         </AnimSection>

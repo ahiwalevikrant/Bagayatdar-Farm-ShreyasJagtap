@@ -66,10 +66,10 @@ export default function Hero({ scrollTo }) {
           <div className="hero__orb floating">
             <img src={HERO_VISUAL.image} alt={HERO_VISUAL.alt} className="hero__orb-image" />
             <div className="hero__orb-overlay" />
-            <div className="hero__orb-badge">
+            {/* <div className="hero__orb-badge">
               <div className="hero__orb-name">बागायतदार फार्म</div>
               <div className="hero__orb-sub">शेतमाल · विश्वासू शेती</div>
-            </div>
+            </div> */}
           </div>
 
           <div className="hero__float-badge hero__float-badge--top">
