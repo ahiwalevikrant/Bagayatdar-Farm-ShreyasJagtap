@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Bagayatdar-Farm-ShreyasJagtap/static/css/main.c3ddc869.css",
-    "main.js": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.526fdba1.js",
+    "main.js": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.0c7e50a9.js",
     "static/media/WhatsApp Image 2026-03-19 at 6.55.08 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.55.08 AM.beee97ec5669d0bf4a1b.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 7.13.54 AM (2).jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 7.13.54 AM (2).3c526fac3f7972b72edd.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.46.13 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.46.13 AM.d8c388145ee1628d3c45.jpeg",
@@ -29,10 +29,10 @@
     "static/media/goat.jpg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/goat.184be017843ba47ad786.jpg",
     "index.html": "/Bagayatdar-Farm-ShreyasJagtap/index.html",
     "main.c3ddc869.css.map": "/Bagayatdar-Farm-ShreyasJagtap/static/css/main.c3ddc869.css.map",
-    "main.526fdba1.js.map": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.526fdba1.js.map"
+    "main.0c7e50a9.js.map": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.0c7e50a9.js.map"
   },
   "entrypoints": [
     "static/css/main.c3ddc869.css",
-    "static/js/main.526fdba1.js"
+    "static/js/main.0c7e50a9.js"
   ]
 }
