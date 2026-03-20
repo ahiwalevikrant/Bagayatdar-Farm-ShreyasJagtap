@@ -330,7 +330,7 @@ export const STATS = [
 export const CONTACT_INFO = {
   address: 'बागायतदार फार्म, जगताप वस्ती, फलटण, सातारा - ४१५५२३',
   phone: '+91 8605546787',
-  whatsapp: '+91 8605546787',
+  whatsapp: '918605546787',
   email: 'bagayatdarfarm@gmail.com',
   mapSrc:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3791.5!2d74.51741731486088!3d18.035241587100835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc3a3c9b326e09b%3A0x2987205ec338e047!2sBagayatdar%20Farm!5e0!3m2!1sen!2sin!4v1',
