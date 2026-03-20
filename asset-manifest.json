@@ -1,13 +1,14 @@
 {
   "files": {
-    "main.css": "/Bagayatdar-Farm-ShreyasJagtap/static/css/main.b5531f24.css",
-    "main.js": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.5e280a9a.js",
+    "main.css": "/Bagayatdar-Farm-ShreyasJagtap/static/css/main.c3ddc869.css",
+    "main.js": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.526fdba1.js",
     "static/media/WhatsApp Image 2026-03-19 at 6.55.08 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.55.08 AM.beee97ec5669d0bf4a1b.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 7.13.54 AM (2).jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 7.13.54 AM (2).3c526fac3f7972b72edd.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.46.13 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.46.13 AM.d8c388145ee1628d3c45.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.45.55 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.45.55 AM.8dd91c579bcf7d5a26ae.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.43.08 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.43.08 AM.ee3f0707c0a2a200675e.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.45.50 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.45.50 AM.9277906543aabadc5465.jpeg",
+    "static/media/logo2.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/logo2.e653630060dea56d3179.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.55.09 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.55.09 AM.e6a9ae2b1f4df40f37c0.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 7.13.54 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 7.13.54 AM.546ba7828e4fc9dc7f90.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.45.59 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.45.59 AM.6308aa4c9a4376b345cf.jpeg",
@@ -19,6 +20,7 @@
     "static/media/WhatsApp Image 2026-03-19 at 6.43.09 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.43.09 AM.0fa6ed38c5ce511bd595.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.46.14 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.46.14 AM.d5322e23f93a151f3cfc.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.46.01 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.46.01 AM.b64080e529a6be76d954.jpeg",
+    "static/media/logo1.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/logo1.4e3997632c9c661238a1.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.44.27 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.44.27 AM.07d0dc577c3cd7fcf5bf.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.46.19 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.46.19 AM.d34c94e4c2643bfa7e8a.jpeg",
     "static/media/WhatsApp Image 2026-03-19 at 6.55.10 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.55.10 AM.14e1e191bc8215b6a01e.jpeg",
@@ -26,11 +28,11 @@
     "static/media/WhatsApp Image 2026-03-19 at 6.45.53 AM.jpeg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/WhatsApp Image 2026-03-19 at 6.45.53 AM.bd3e570329c22c9d39d8.jpeg",
     "static/media/goat.jpg": "/Bagayatdar-Farm-ShreyasJagtap/static/media/goat.184be017843ba47ad786.jpg",
     "index.html": "/Bagayatdar-Farm-ShreyasJagtap/index.html",
-    "main.b5531f24.css.map": "/Bagayatdar-Farm-ShreyasJagtap/static/css/main.b5531f24.css.map",
-    "main.5e280a9a.js.map": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.5e280a9a.js.map"
+    "main.c3ddc869.css.map": "/Bagayatdar-Farm-ShreyasJagtap/static/css/main.c3ddc869.css.map",
+    "main.526fdba1.js.map": "/Bagayatdar-Farm-ShreyasJagtap/static/js/main.526fdba1.js.map"
   },
   "entrypoints": [
-    "static/css/main.b5531f24.css",
-    "static/js/main.5e280a9a.js"
+    "static/css/main.c3ddc869.css",
+    "static/js/main.526fdba1.js"
   ]
 }
